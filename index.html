@@ -1,12 +1,272 @@
 <!doctype html>
-<html lang="ja">
+<html lang="ja" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>就活に使えるファイルの一覧</title>
+  <meta name="theme-color" content="#f7f8fa">
+  <meta name="description" content="新卒採用のトレンド、頻出面接質問、選考準備のヒントを短時間で把握できる就活情報サイト。">
+  <title>選考ナウ — 就活のリアルを、俯瞰する。</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
 </head>
 <body>
-  <h1>このサイトには、就活時に役立つファイルを格納していきます。</h1>
-  <p>必要なものを必要な時に活用ください。</p>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <div class="topline">
+    <div class="topline-inner">
+      <span class="live-dot" aria-hidden="true"></span>
+      <span>27・28卒向け <span class="topline-divider">/</span> 採用の動きと面接準備を、ひと目で</span>
+      <a href="#data-note">データについて <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="選考ナウ ホーム">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" role="img"><rect x="1" y="1" width="38" height="38" rx="12" fill="currentColor"/><path d="M11 27h4V19h-4zm7 0h4V14h-4zm7 0h4V9h-4z" fill="#69D2C2"/><path d="M11 13.5h4V10h-4z" fill="#F18A5A"/></svg>
+        </span>
+        <span class="brand-copy"><strong>選考ナウ</strong><small>就活のリアルを、俯瞰する。</small></span>
+      </a>
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <a href="#trends">トレンド</a>
+        <a href="#questions">面接質問</a>
+        <a href="#companies">企業データ</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" id="theme-toggle" aria-label="ダークモードに切り替え" title="テーマを切り替え">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          <span class="theme-label">テーマ</span>
+        </button>
+        <a class="header-cta" href="#prepare">準備を始める <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="モバイルナビゲーション" hidden>
+      <a href="#trends">トレンド</a><a href="#questions">面接質問</a><a href="#companies">企業データ</a><a href="#prepare">準備チェック</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-noise" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow eyebrow-light"><span class="eyebrow-line"></span>新卒採用のトレンドレポート <span class="eyebrow-year">2027—28</span></div>
+          <h1 id="hero-title">採用の動きも、<br><em>面接の準備も。</em></h1>
+          <p class="hero-lede">いま知っておきたい就活の変化を、<br class="desktop-only">数字と具体例から、さっとつかむ。</p>
+          <div class="hero-actions">
+            <a class="button button-warm" href="#trends">全体像を見る <span aria-hidden="true">↓</span></a>
+            <a class="text-link-light" href="#questions">頻出質問をチェック <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-footnote"><span class="footnote-dot"></span>掲載数値は提供原稿ベース。出典・調査条件は確認中です。</p>
+        </div>
+        <div class="hero-board" aria-label="注目データ">
+          <div class="board-topline"><span>QUICK SIGNALS</span><span class="board-period"><i></i> 27・28卒</span></div>
+          <div class="hero-stat hero-stat-main">
+            <div class="stat-meta"><span>12月までに選考開始</span><span class="stat-arrow">↗</span></div>
+            <div class="stat-number">約<span>6</span>割</div>
+            <p>27卒｜企業の選考開始が早期化</p>
+            <div class="mini-chart" aria-hidden="true"><span style="--h:32%"></span><span style="--h:44%"></span><span style="--h:51%"></span><span style="--h:63%"></span><span style="--h:72%"></span><span style="--h:86%"></span><span style="--h:100%"></span></div>
+          </div>
+          <div class="board-bottom">
+            <div class="board-stat"><span class="board-stat-label">28卒｜年内に面接開始予定</span><strong>54<small>%超</small></strong></div>
+            <div class="board-rule"></div>
+            <div class="board-stat board-stat-teal"><span class="board-stat-label">面接で最多の質問</span><strong>志望動機</strong><small>約53%</small></div>
+          </div>
+          <div class="board-caption">数字から、選考の「今」を見る <span aria-hidden="true">↗</span></div>
+        </div>
+      </div>
+      <div class="hero-orbit orbit-one" aria-hidden="true"></div><div class="hero-orbit orbit-two" aria-hidden="true"></div>
+    </section>
+
+    <div class="signal-strip" aria-label="このサイトでわかること">
+      <div><span class="signal-index">01</span><span>早期化の現在地</span></div><div><span class="signal-index">02</span><span>選考の変化</span></div><div><span class="signal-index">03</span><span>質問の傾向と対策</span></div><div class="signal-strip-note">流れをつかみ、自分の準備へ。</div>
+    </div>
+
+    <section class="explore-section section-wrap" aria-labelledby="explore-title">
+      <div class="section-kicker"><span class="kicker-icon">⌕</span> FIND YOUR SIGNAL</div>
+      <div class="explore-heading">
+        <div><h2 id="explore-title">知りたいことから、<br class="mobile-only">すぐ探す。</h2><p>キーワードや卒年度で、関連情報を絞り込めます。</p></div>
+        <div class="result-count" aria-live="polite"><strong id="result-count">—</strong><span>件を表示</span></div>
+      </div>
+      <div class="filter-panel">
+        <label class="searchbox" for="site-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="site-search" placeholder="例：インターン、AI面接、志望動機" autocomplete="off"><kbd>⌘ K</kbd></label>
+        <label class="year-filter"><span>対象年度</span><select id="year-filter" aria-label="対象年度"><option value="all">すべて</option><option value="2027">2027卒</option><option value="2028">2028卒</option><option value="2029">29卒以降</option></select></label>
+      </div>
+      <div class="topic-chips" role="group" aria-label="情報カテゴリで絞り込む">
+        <button class="topic-chip active" type="button" data-filter-topic="all" aria-pressed="true">すべて</button>
+        <button class="topic-chip" type="button" data-filter-topic="schedule" aria-pressed="false">早期化</button>
+        <button class="topic-chip" type="button" data-filter-topic="selection" aria-pressed="false">選考手法</button>
+        <button class="topic-chip" type="button" data-filter-topic="interview" aria-pressed="false">面接質問</button>
+        <button class="topic-chip" type="button" data-filter-topic="preparation" aria-pressed="false">準備のヒント</button>
+      </div>
+    </section>
+
+    <section class="overview section-wrap" aria-labelledby="overview-title">
+      <div class="section-heading" id="trends">
+        <div><div class="section-kicker">THE BIG PICTURE <span class="kicker-line"></span></div><h2 id="overview-title">就活の「今」を、<br class="mobile-only">3つの変化で。</h2></div>
+        <p class="section-aside">早く動く企業が増える一方、選考の中身は多様化。<br>まずは大きな流れを押さえよう。</p>
+      </div>
+      <div class="trend-grid">
+        <article class="trend-card trend-card-feature filterable" data-years="2027 2028 2029" data-topic="schedule" data-search="スケジュール 早期化 面接 選考開始 内々定 インターン 年内 前倒し 2027 2028 2029">
+          <div class="trend-card-top"><span class="card-index">01 / TIMING</span><span class="tag tag-orange">早期化</span></div>
+          <div class="trend-icon icon-clock" aria-hidden="true"><span></span></div>
+          <h3>選考は、<br>「春一斉」から「分散型」へ。</h3>
+          <p>27卒は大学3年の秋から選考が動き始める傾向。インターン経由の早期選考も存在感を増しています。</p>
+          <div class="card-metric"><strong>約6割</strong><span>27卒｜12月までに選考開始した企業</span></div>
+          <div class="card-footer"><span>27・28卒</span><a href="#timeline" aria-label="早期化の詳細を見る">詳しく見る <b>↗</b></a></div>
+        </article>
+        <article class="trend-card filterable" data-years="2027 2028" data-topic="selection" data-search="選考 AI 面接 生成AI デジタル Webテスト 録画 動画 技術課題">
+          <div class="trend-card-top"><span class="card-index">02 / FORMAT</span><span class="tag tag-teal">選考手法</span></div>
+          <div class="trend-symbol symbol-spark" aria-hidden="true">✳</div>
+          <h3>AI時代の選考、<br>「使い方」も問われる。</h3>
+          <p>AI面接はまだ限定的。一方、生成AIを前提に質問や技術課題を見直す企業が増えています。</p>
+          <div class="card-metric"><strong>約7割</strong><span>技術選考の見直しを示す原稿記載値</span></div>
+          <div class="card-footer"><span>AI・デジタル</span><a href="#methods">詳しく見る <b>↗</b></a></div>
+        </article>
+        <article class="trend-card filterable" data-years="2027 2028" data-topic="interview" data-search="面接 質問 志望動機 ガクチカ 自己紹介 強み 学業 履修 成績">
+          <div class="trend-card-top"><span class="card-index">03 / QUESTIONS</span><span class="tag tag-violet">面接質問</span></div>
+          <div class="trend-symbol symbol-chat" aria-hidden="true"><span>?</span></div>
+          <h3>エピソードの先にある、<br>「なぜ」を深掘り。</h3>
+          <p>志望理由やガクチカに加え、行動の背景・思考プロセス・学びの再現性が問われます。</p>
+          <div class="card-metric"><strong>約53%</strong><span>面接で「志望動機」が出た割合</span></div>
+          <div class="card-footer"><span>質問ランキング</span><a href="#questions">質問を見る <b>↗</b></a></div>
+        </article>
+      </div>
+      <p class="source-inline"><span>※</span>割合は添付原稿に記載された値です。調査名・対象・期間・原典URLは未記載のため、公開前に確認してください。</p>
+    </section>
+
+    <section class="timeline-section" id="timeline">
+      <div class="section-wrap timeline-inner">
+        <div class="section-heading timeline-heading">
+          <div><div class="section-kicker">TIMING SHIFT <span class="kicker-line"></span></div><h2>選考カレンダーは、<br class="mobile-only">早めに動く。</h2></div>
+          <div class="timeline-stat"><span>年内から、選考が始まる企業も。</span><strong>54<small>%超</small></strong><small>28卒｜年内に面接開始予定</small></div>
+        </div>
+        <div class="timeline" aria-label="選考スケジュールの目安">
+          <div class="timeline-rule" aria-hidden="true"></div>
+          <article class="timeline-item filterable" data-years="2027 2028" data-topic="schedule" data-search="夏 秋 インターン 仕事体験 接点 採用直結 早期選考">
+            <div class="timeline-dot"><span>夏</span></div><div class="timeline-copy"><span class="timeline-period">SUMMER / AUTUMN</span><h3>インターン・仕事体験</h3><p>就業体験を通じた相互理解が進み、早期選考への入口になるケースも。</p><span class="timeline-label">早期接点の入り口</span></div>
+          </article>
+          <article class="timeline-item filterable" data-years="2027 2028" data-topic="schedule" data-search="10月 面接開始 27卒 3年生 秋">
+            <div class="timeline-dot"><span>秋</span></div><div class="timeline-copy"><span class="timeline-period">OCTOBER</span><h3>27卒｜面接開始のピーク</h3><p>原稿では、大学3年の10月が最多とされています。企業ごとに日程は異なります。</p><span class="timeline-label">27卒の傾向</span></div>
+          </article>
+          <article class="timeline-item filterable" data-years="2027 2028" data-topic="schedule" data-search="12月 年内 面接開始 内々定 2027 2028">
+            <div class="timeline-dot timeline-dot-hot"><span>冬</span></div><div class="timeline-copy"><span class="timeline-period">DECEMBER — FEBRUARY</span><h3>年内から選考・内々定</h3><p>27卒は12月の内々定出しが最多との記載。28卒でも年内や2月までの開始予定が多いとされています。</p><span class="timeline-label timeline-label-hot">早めの準備が安心</span></div>
+          </article>
+          <article class="timeline-item filterable" data-years="2029" data-topic="schedule" data-search="29卒 2029 政府 ルール ガイドライン 選考開始 内定">
+            <div class="timeline-dot timeline-dot-muted"><span>29+</span></div><div class="timeline-copy"><span class="timeline-period">GUIDELINE / TO VERIFY</span><h3>29卒以降｜制度情報は要確認</h3><p>原稿には政府ルール変更の記載があります。公表時期・内容は、公開前に公式発表で確認してください。</p><span class="timeline-label timeline-label-muted">出典確認中</span></div>
+          </article>
+        </div>
+        <div class="official-vs-actual"><span class="ov-label">大事な視点</span><p>政府の就活ルールと企業ごとの実際の選考時期は異なることがあります。志望企業の公式採用ページと最新案内も必ず確認しましょう。</p><a href="#data-note">掲載情報の扱い <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="methods-section section-wrap" id="methods" aria-labelledby="methods-title">
+      <div class="section-heading">
+        <div><div class="section-kicker">SELECTION FORMAT <span class="kicker-line"></span></div><h2 id="methods-title">選考の形も、<br class="mobile-only">少しずつ変わる。</h2></div>
+        <p class="section-aside">「AI面接が当たり前」と決めつけず、<br>企業ごとの案内を確かめよう。</p>
+      </div>
+      <div class="methods-layout">
+        <article class="methods-spotlight filterable" data-years="2027 2028" data-topic="selection" data-search="AI面接 導入 2.7 パーセント 工数 公平性 直接接点">
+          <div class="spotlight-number">2.7<span>%</span></div><div class="spotlight-content"><span class="spotlight-label">AI INTERVIEW</span><h3>AI面接の導入は、<br>まだ限定的という調査記載。</h3><p>一方で、工数削減や評価の公平性に期待する企業も。候補者との直接接点が減ることを懸念する声も記載されています。</p></div>
+          <div class="spotlight-side-note">出典・調査条件の確認が必要な原稿値です。</div>
+        </article>
+        <div class="method-list">
+          <article class="method-row filterable" data-years="2027 2028" data-topic="selection" data-search="生成AI 技術課題 AI使用可 エンジニア 選考">
+            <span class="method-icon">AI</span><div><span class="method-label">ENGINEERING</span><h3>AIを使う前提の技術課題</h3><p>利用可の条件や、成果だけでなく考え方をどう説明するかを事前に確認。</p></div><span class="method-arrow">↗</span>
+          </article>
+          <article class="method-row filterable" data-years="2027 2028" data-topic="selection" data-search="Webテスト 適性検査 録画面接 PR動画">
+            <span class="method-icon method-icon-orange">WEB</span><div><span class="method-label">DIGITAL TOOLS</span><h3>Webテスト・録画・PR動画</h3><p>形式や提出期限、撮影環境などを早めに確認しておくと安心。</p></div><span class="method-arrow">↗</span>
+          </article>
+          <article class="method-row filterable" data-years="2027 2028" data-topic="selection" data-search="学業 履修履歴 成績証明書 学業成果 ガクチカ">
+            <span class="method-icon method-icon-lilac">学</span><div><span class="method-label">ACADEMIC RECORD</span><h3>学業・履修履歴にも注目</h3><p>活動経験だけでなく、学んだ内容や成果をどう伝えるかも整理しよう。</p></div><span class="method-arrow">↗</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="questions-section" id="questions" aria-labelledby="questions-title">
+      <div class="section-wrap questions-inner">
+        <div class="section-heading questions-heading">
+          <div><div class="section-kicker section-kicker-light">INTERVIEW QUESTIONS <span class="kicker-line"></span></div><h2 id="questions-title">面接でよく聞かれる、<br><em>5つの質問。</em></h2><p class="questions-intro">回答を暗記するより、「なぜそう考えたか」を自分の言葉で話せる準備を。</p></div>
+          <div class="question-total"><strong>66</strong><span>件の面接報告を集計<br>した例として記載</span><small>27卒｜提供原稿より</small></div>
+        </div>
+        <div class="question-board">
+          <div class="question-board-head"><span>FREQUENTLY ASKED</span><span>出現割合（原稿記載）</span></div>
+          <div class="question-list">
+            <article class="question-row question-row-top filterable" data-years="2027" data-topic="interview" data-search="志望動機 志望理由 なぜ業界 なぜ会社 入社後 53">
+              <div class="question-rank">01</div><div class="question-name"><strong>志望動機・志望理由</strong><span>「なぜこの業界？なぜこの会社？」</span></div><div class="question-bar"><span style="--bar:53%"></span></div><div class="question-percent">約53<small>%</small></div>
+            </article>
+            <article class="question-row filterable" data-years="2027" data-topic="interview" data-search="ガクチカ 学生時代 力 入れたこと 45.5">
+              <div class="question-rank">02</div><div class="question-name"><strong>ガクチカ</strong><span>学生時代に力を入れたこと</span></div><div class="question-bar"><span style="--bar:45.5%"></span></div><div class="question-percent">約45.5<small>%</small></div>
+            </article>
+            <article class="question-row filterable" data-years="2027" data-topic="interview" data-search="自己紹介 35">
+              <div class="question-rank">03</div><div class="question-name"><strong>自己紹介</strong><span>あなたらしさが伝わる導入を</span></div><div class="question-bar"><span style="--bar:35%"></span></div><div class="question-percent">約35<small>%</small></div>
+            </article>
+            <article class="question-row filterable" data-years="2027" data-topic="interview" data-search="自己PR 強み 33">
+              <div class="question-rank">04</div><div class="question-name"><strong>自己PR・強み</strong><span>強みをどう活かしたか</span></div><div class="question-bar"><span style="--bar:33%"></span></div><div class="question-percent">約33<small>%</small></div>
+            </article>
+            <article class="question-row filterable" data-years="2027" data-topic="interview" data-search="他社 選考状況 26">
+              <div class="question-rank">05</div><div class="question-name"><strong>他社の選考状況</strong><span>就活の軸と一貫性を伝える</span></div><div class="question-bar"><span style="--bar:26%"></span></div><div class="question-percent">約26<small>%</small></div>
+            </article>
+          </div>
+          <div class="question-board-foot"><span>ほかにも：挫折経験・キャリアプラン・大学選択理由・チーム経験</span><span>27卒の面接報告例 <b>↗</b></span></div>
+        </div>
+        <p class="question-disclaimer">※添付原稿にある「面接報告66件」の集計例です。調査元・母数・集計条件は原典をご確認ください。</p>
+        <div class="deep-dive">
+          <div class="deep-dive-title"><span class="section-kicker section-kicker-light">GO ONE LEVEL DEEPER</span><h3>「なぜ？」に、<br>自分の答えを持とう。</h3><p>経験の大小より、考え方と学びのつながりを整理。</p></div>
+          <div class="deep-steps">
+            <div class="deep-step"><span>01</span><div><strong>背景</strong><small>なぜそれを選んだ？</small></div></div>
+            <div class="deep-step"><span>02</span><div><strong>工夫</strong><small>何を考え、どう動いた？</small></div></div>
+            <div class="deep-step"><span>03</span><div><strong>結果</strong><small>何が変わった？</small></div></div>
+            <div class="deep-step"><span>04</span><div><strong>再現性</strong><small>次にどう活かす？</small></div></div>
+          </div>
+          <div class="deep-side-note">志望動機は「業界 → 会社 → 入社後」の順に、自分の経験と結びつける。</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="preparation-section section-wrap" id="prepare" aria-labelledby="prepare-title">
+      <div class="section-heading">
+        <div><div class="section-kicker">YOUR NEXT MOVE <span class="kicker-line"></span></div><h2 id="prepare-title">今日からできる、<br class="mobile-only">4つの準備。</h2></div>
+        <p class="section-aside">小さく整理しておけば、<br>選考が早まっても慌てにくい。</p>
+      </div>
+      <div class="prep-layout">
+        <div class="prep-checklist" id="checklist">
+          <label class="check-item filterable" data-years="2027 2028" data-topic="preparation" data-search="インターン 仕事体験 夏 秋 早期選考 応募カレンダー"><input type="checkbox" data-check="schedule"><span class="custom-check"></span><span class="check-copy"><strong>応募・選考カレンダーを作る</strong><small>インターンから本選考まで、気になる企業の日程を一つに。</small></span><span class="check-number">01</span></label>
+          <label class="check-item filterable" data-years="2027 2028" data-topic="preparation" data-search="ガクチカ 深掘り 背景 工夫 結果 学び"><input type="checkbox" data-check="story"><span class="custom-check"></span><span class="check-copy"><strong>経験を「背景・工夫・結果・学び」で整理</strong><small>数字がなくても、行動の理由と変化を具体的に。</small></span><span class="check-number">02</span></label>
+          <label class="check-item filterable" data-years="2027 2028" data-topic="preparation" data-search="AI 面接 録画 Webテスト 生成AI 話す練習"><input type="checkbox" data-check="digital"><span class="custom-check"></span><span class="check-copy"><strong>録画・Webテストの形式に慣れる</strong><small>AIを使った経験も、自分の言葉で説明できるように。</small></span><span class="check-number">03</span></label>
+          <label class="check-item filterable" data-years="2027 2028" data-topic="preparation" data-search="企業研究 OB訪問 インターン 公式情報 相互理解"><input type="checkbox" data-check="research"><span class="custom-check"></span><span class="check-copy"><strong>企業のリアルを一次情報で確かめる</strong><small>公式情報・インターン・OB訪問など、複数の接点から。</small></span><span class="check-number">04</span></label>
+          <div class="check-progress"><span>準備の進捗</span><div class="progress-track"><span id="progress-bar"></span></div><strong id="progress-text">0 / 4</strong></div>
+        </div>
+        <aside class="prep-note"><div class="note-mark">“</div><p>企業は早く接点を持ちたい。<br><strong>あなたは、深く理解して選ぶ。</strong></p><span>焦らず、自分のペースで情報を集めよう。</span><a href="#companies">企業情報を見る <b>↗</b></a></aside>
+      </div>
+    </section>
+
+    <section class="company-section" id="companies" aria-labelledby="companies-title">
+      <div class="section-wrap company-inner">
+        <div class="section-heading">
+          <div><div class="section-kicker">COMPANY INSIGHTS <span class="kicker-line"></span></div><h2 id="companies-title">会社ごとの選考情報を、<br class="mobile-only">横並びで。</h2></div>
+          <p class="section-aside">企業別データはこれから追加。<br>事実のない情報は掲載しません。</p>
+        </div>
+        <div class="company-feature">
+          <div class="company-feature-copy"><span class="tag tag-dark">企業別データベース</span><h3>選考フローも、<br>聞かれた質問も。</h3><p>企業・年度・職種ごとに、面接回数や選考の特徴を比べられる場所を準備しています。</p>
+            <div class="company-features"><span><i>01</i> 選考フロー</span><span><i>02</i> 面接の形式・回数</span><span><i>03</i> 質問と深掘り</span></div>
+          </div>
+          <div class="company-placeholder"><div class="placeholder-orbit" aria-hidden="true"><span>COMPANY</span><b>?</b></div><span class="coming-label"><i></i> DATA IN PROGRESS</span><strong>企業情報は準備中</strong><p>企業別の一次情報が確認でき次第、年度・職種ごとに追加します。</p><span class="placeholder-filters"><span>卒年度</span><span>業界</span><span>職種</span></span></div>
+        </div>
+        <div class="compare-banner"><div class="compare-icon" aria-hidden="true">⇄</div><div><strong>気になる企業を、2〜3社で比較。</strong><span>データ追加後に、選考フロー・質問傾向の比較機能を公開予定です。</span></div><span class="compare-status">準備中</span></div>
+      </div>
+    </section>
+
+    <section class="data-note-section section-wrap" id="data-note" aria-labelledby="data-note-title">
+      <div class="data-note-icon" aria-hidden="true">i</div><div><span class="section-kicker">EDITORIAL NOTE</span><h2 id="data-note-title">数字は、出典とセットで。</h2><p>このページの割合・制度情報は、提供いただいた原稿をもとにした仮掲載です。原稿には調査名、対象者、集計期間、原典URLが含まれていないため、公開運用の前に出典を確認し、確認できない数値は削除または注記してください。年度・業界・企業による違いもあります。個別企業の最新情報は、企業の公式採用情報でご確認ください。</p></div><a href="#top" class="back-top">ページ上部へ ↑</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner"><a class="brand brand-footer" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><rect x="1" y="1" width="38" height="38" rx="12" fill="currentColor"/><path d="M11 27h4V19h-4zm7 0h4V14h-4zm7 0h4V9h-4z" fill="#69D2C2"/><path d="M11 13.5h4V10h-4z" fill="#F18A5A"/></svg></span><span class="brand-copy"><strong>選考ナウ</strong><small>就活のリアルを、俯瞰する。</small></span></a><div class="footer-right"><span>情報を見比べ、自分らしい選択へ。</span><small>© <span id="current-year">2026</span> 選考ナウ</small></div></div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
